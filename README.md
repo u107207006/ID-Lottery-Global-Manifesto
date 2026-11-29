@@ -1,3 +1,41 @@
+
+民主是？你相信嗎！？ 最後停在 215 票（0.29%）。
+
+當選人忙著謝票，落選人忙著發表感謝詞， 我健康接受、勇敢面對，坦然承認選輸了！也在此向世界留下我的感謝與警訊。
+
+讓世界看見 2026 年 11 月 28 日南投開票夜最直接、最震撼的對照： 縣長選戰中，返鄉參選的民進黨牙醫師温世政同樣是「政治素人」首度投入南投選戰，在政黨資源與中央首長輔選下，即便最終未能勝選，開票過程中仍一路開出數萬至十萬級距的政黨基本盤票數； 而我以中國醫藥大學藥學碩士的專業背景，初次參選南投縣第一選區縣議員，提出「一、不連任承諾；二、不選政黨」兩項核心政見，靠雙腳勤走拜訪，最終卻停在 215 票（0.29%），成為 17 名候選人中的極端低點，連 10 萬元保證金都被沒收！
+
+我個人的失敗落選，若能喚醒台灣人民，才是功德一件，比起我順利當選還重要！ 這創下紀錄的 215 票，沒有羞辱了我，而是讓南投、讓台灣羞辱了！ 真正可悲的，是「政黨帝制萬萬年」中毒已深——當選票永遠被政黨、派系與既得利益綁架，連 0.3% 打破連任、拒絕黨派的獨立聲音都容不下時，如果知識分子選擇沉默，人民只會繼續在無知與無感中沉淪。
+
+我盡了知識分子的義務，把這記最刺眼的警訊留在歷史裡——戳破盲點，台灣民主才是最大的受益者。
+
+落選！ 謝謝南投民主的 215 票！ 謝謝這段時間給我的鼓勵！ 人民加油，祝福南投，祝福台灣！
+
+選舉結束，回歸生活， 接下來專心把《告官》拍好、 做看護 做按摩 做音樂 把日子過好。
+
+
+What is democracy? Do you believe in it!? The final tally stopped at 215 votes (0.29%).
+
+The winners are busy thanking voters, while the defeated are busy delivering their own words of gratitude. I accept this with a healthy mind, face it courageously, and openly admit defeat! Here, I leave both my thanks and my warning to the world.
+
+Let the world see the most direct and shocking contrast from Nantou's election night on November 28, 2026: In the County Magistrate race, DPP candidate Wen Shih-cheng—a dentist and fellow "political newcomer" returning home to run in Nantou for the very first time—was backed by party machinery and central government leaders. Even though he did not win, he still garnered tens of thousands to over a hundred thousand base votes from party mobilization. Meanwhile, with a Master of Pharmacy degree from China Medical University, I ran for the very first time in Nantou County Council District 1 on two core independent platforms:
+
+A pledge of no re-election
+
+No party affiliation Walking the streets tirelessly on foot, my final tally stopped at just 215 votes (0.29%)—the extreme low among all 17 candidates—and even my NT$100,000 security deposit was forfeited!
+
+If my personal defeat can awaken the people of Taiwan, it is a profound merit—far more important than my own election victory! This record-low 215 votes did not humiliate me; it humiliated Nantou, and it humiliated Taiwan! What is truly tragic is how deeply poisoned we are by the "eternal reign of political parties"—when ballots remain hostage to political parties, factions, and vested interests, leaving not even 0.3% of space for an independent voice opposing re-election and partisan control, if intellectuals choose silence, the public will only sink deeper into ignorance and apathy.
+
+I have fulfilled my duty as an intellectual by leaving this stark warning in the historical record—only by piercing through these blind spots can Taiwan’s democracy truly benefit.
+
+Defeated! Thank you, Nantou, for these 215 democratic votes! Thank you to everyone who offered encouragement along the way! Stay strong, people! Bless Nantou, and bless Taiwan!
+
+The election is over; it’s time to return to daily life. Moving forward, I will focus on making the film Accusing Officials (Gao Guan), working as a caregiver, practicing massage therapy, creating music, and living my life well.
+
+
+
+- - - - -----------
+
 南投縣議員（南投市+名間鄉）第一選區 ⑧ 號候選人 許纘融
 
 --------------------------
