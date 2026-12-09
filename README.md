@@ -4,9 +4,57 @@
 
 本工作室謝絕各政黨及政黨黨員之服務邀約（含按摩調理、私人看護、音樂交流）。
 
-老闆以前參選過、也告過官，現在只想把每一雙手、每一段旋律、每一次服務做到最好。認同規矩，歡迎預約；政黨人士，敬請繞道。
+老闆以前參選過、也告過官，現在只想把每一雙手、每一段旋律、每一次服務做到最好。
+認同規矩，歡迎預約；政黨人士，敬請繞道。
 
 ——我健康、我快樂、我勇敢，這就是許纘融的真性情！手機 0921-821-037
+
+
+【為什麼我「拒談政黨」？寫給台灣與全世界人民的宣言】
+
+世人常說「店內拒談政治」，那往往是因為心裡暗藏政黨傾向、怕得罪特定顏色；
+但我選擇「拒談政黨」，
+是因為我看透了政黨體制的惡劣！
+
+我要向全世界清清楚楚地說明：
+放眼古今中外，
+多少政黨與政客表面上高喊民主與口號，
+背地裡卻只懂得圖利財團、鞏固政黨私利，
+根本不顧基層人民的死活與真實福利！
+
+我是 許纘融（Hsu Tsuan-Jung），
+我健康、我快樂、我勇敢。
+我不靠政黨分贓過日子，
+我靠自己的雙手做按摩調理、
+用專業與良心做醫療看護、
+用真性情做音樂。
+
+先把自己活得健康強大、把專業做到極致，
+將來才更有力量去幫助全台灣、
+乃至全世界同樣厭惡政黨惡鬥的普通人民！
+
+
+
+英文國際宣言（讓全世界看得懂的品牌哲學）
+
+
+【Brand Name】Severely Allergic to Political Parties — Professional Massage, Nursing Care & Music (Do Not Disturb, Thank You)
+
+Focused strictly on professionalism, health, and music—zero tolerance for party politics.
+
+This studio declines all service requests from political parties and registered party members (including massage therapy, private nursing care, and music collaborations).
+
+The owner has run for public office and taken the authorities to court. Today, my sole focus is putting my heart and skill into every pair of hands, every melody, and every client. If you respect the rules, you are warmly welcome; if you are a party operative, please walk away.
+
+【Why I Reject Political Parties — A Manifesto to the People of the World】
+
+People often say, "No talking about politics," usually because they harbor hidden partisan loyalties and fear offending one side or the other. I say, "No talking about political parties"—because I have seen through the rot and hypocrisy of partisan machines!
+
+Let me make this crystal clear to the world: Across the globe, far too many political parties and politicians preach democracy in public while serving corporate conglomerates and party self-interest behind closed doors—completely neglecting the real welfare of ordinary people.
+
+I am Hsu Tsuan-Jung (許纘融)—healthy, happy, and fearless. I do not live off political handouts or party favors. I earn an honest living through skilled massage therapy, dedicated nursing care, and authentic music.
+
+Only by standing tall, staying independent, and strengthening myself can I gain the power to help ordinary people—in Taiwan and around the world—who are tired of partisan manipulation!
  
  
  
