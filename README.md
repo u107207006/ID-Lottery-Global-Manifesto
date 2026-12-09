@@ -1,6 +1,6 @@
 【店名】對政黨嚴重過敏，專業做按摩、做看護、做音樂，請勿擾，敬請見諒
 
-只做專業、只講健康、只玩音樂，拒絕政黨政治。
+只做專業、只講健康、只玩音樂，拒絕政黨政治。沒有政黨電視台頻道與播出。
 
 本工作室謝絕各政黨及政黨黨員之服務邀約（含按摩調理、私人看護、音樂交流）。
 
@@ -10,11 +10,11 @@
 ——我健康、我快樂、我勇敢，這就是許纘融的真性情！手機 0921-821-037
 
 
-【為什麼我「拒談政黨」？寫給台灣與全世界人民的宣言】
+【為什麼我「拒絕政黨」？寫給台灣與全世界人民的宣言】
 
 世人常說「店內拒談政治」，那往往是因為心裡暗藏政黨傾向、怕得罪特定顏色；
-但我選擇「拒談政黨」，
-是因為我看透了政黨體制的惡劣！
+但我選擇「拒絕政黨」，沒有政黨電視台頻道與播出。
+是因為我看到了政黨體制對台灣的惡劣傷害！
 
 我要向全世界清清楚楚地說明：
 放眼古今中外，
@@ -37,25 +37,43 @@
 
 英文國際宣言（讓全世界看得懂的品牌哲學）
 
-
 【Brand Name】Severely Allergic to Political Parties — Professional Massage, Nursing Care & Music (Do Not Disturb, Thank You)
 
-Focused strictly on professionalism, health, and music—zero tolerance for party politics.
+
+Focused strictly on professionalism, health, and music—zero tolerance for party politics. No partisan TV channels or broadcasts.
+
 
 This studio declines all service requests from political parties and registered party members (including massage therapy, private nursing care, and music collaborations).
 
-The owner has run for public office and taken the authorities to court. Today, my sole focus is putting my heart and skill into every pair of hands, every melody, and every client. If you respect the rules, you are warmly welcome; if you are a party operative, please walk away.
 
-【Why I Reject Political Parties — A Manifesto to the People of the World】
+The owner has run for public office and taken the authorities to court. Today, my sole focus is putting my heart and skill into every pair of hands, every melody, and every client.
 
-People often say, "No talking about politics," usually because they harbor hidden partisan loyalties and fear offending one side or the other. I say, "No talking about political parties"—because I have seen through the rot and hypocrisy of partisan machines!
 
-Let me make this crystal clear to the world: Across the globe, far too many political parties and politicians preach democracy in public while serving corporate conglomerates and party self-interest behind closed doors—completely neglecting the real welfare of ordinary people.
+If you respect the rules, you are warmly welcome; if you are a party operative, please walk away.
 
-I am Hsu Tsuan-Jung (許纘融)—healthy, happy, and fearless. I do not live off political handouts or party favors. I earn an honest living through skilled massage therapy, dedicated nursing care, and authentic music.
 
-Only by standing tall, staying independent, and strengthening myself can I gain the power to help ordinary people—in Taiwan and around the world—who are tired of partisan manipulation!
- 
+——I am healthy, happy, and fearless. That is the true spirit of Hsu Tsuan-Jung! Mobile: +886-921-821-037
+
+
+【Why I Reject Political Parties — A Manifesto to the People of Taiwan and the World】
+
+
+People often say, "No talking about politics in the shop," usually because they harbor hidden partisan loyalties and fear offending one side or the other.
+
+I choose to "Reject Political Parties"—and there are no partisan TV channels or broadcasts in my space—because I have witnessed firsthand the devastating harm that the partisan system has inflicted on Taiwan!
+
+
+Let me make this crystal clear to the world:
+
+Across the globe, throughout history and today, far too many political parties and politicians preach democracy and empty slogans in public, while behind closed doors they care only about enriching corporate conglomerates and serving party self-interest—completely disregarding the survival and real welfare of ordinary people!
+
+
+I am Hsu Tsuan-Jung (許纘融)—healthy, happy, and fearless.
+
+I do not live off political handouts or backroom party spoils. I earn an honest living through skilled massage therapy with my own two hands, dedicated nursing care with professionalism and conscience, and authentic music from the heart.
+
+
+Only by standing tall, living strong and healthy, and perfecting my craft can I gain the power to help ordinary people—across Taiwan and around the world—who are equally sick and tired of destructive partisan warfare!
  
  
  - - - - ------------
