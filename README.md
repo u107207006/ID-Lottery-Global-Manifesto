@@ -1,4 +1,62 @@
-Supplementary Criminal Complaint Brief (III) and Constitutional Historical Record — Petition for Comprehensive Criminal Investigation into Partisan Collusion Over Electoral Fraud, Administrative Conflict of Interest by Election Commissions, and Third-Degree Kinship Patronage Networks
+過去的黨外運動，
+
+耗費了太大的社會成本，
+
+結果換來的，
+
+卻只是政黨輪流貪— —
+
+「政黨帝制萬萬歲！」
+
+過去抓賄選，
+
+檢調只能被動等線民檢舉、
+
+抓幾個外圍發錢的小樁腳，
+
+真正的大咖永遠沒事。
+
+
+細細品讀後！
+
+（今(14日)早 9 時正式限時掛號寄出存證｜南投地檢署 115 年度他字第 1806 號・慈股）
+
+買票是民主之毒瘤，
+
+作票更是竊國之重罪。
+
+這次「告官」，
+
+如果能真正抓好幾個，
+
+台灣才是真正的民主大進步，
+
+人民才能真正做主！ 
+
+這些人要倒大楣，
+
+可能全部抓起來喔！
+
+
+如果你也受夠了
+
+「選前砸錢買票、
+
+開票製造黑箱、
+
+選後政黨握手私了」的戲碼，
+
+請幫我把這篇分享出去。
+
+政黨的違法就是違法，
+
+真正民主真相值得我們台灣一起守到底！ 
+
+
+  - - - - --------- --- - - - -
+ 
+ 
+ Supplementary Criminal Complaint Brief (III) and Constitutional Historical Record — Petition for Comprehensive Criminal Investigation into Partisan Collusion Over Electoral Fraud, Administrative Conflict of Interest by Election Commissions, and Third-Degree Kinship Patronage Networks
 
 Case No.: 115-Ta-1806 (Consolidated with the Criminal Complaint filed on December 4, 2026 [ROC Year 115] and the Supplementary Brief (II) filed on December 11, 2026)
 
