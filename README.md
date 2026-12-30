@@ -3,7 +3,7 @@
 
  - - - ---- - - - 
 
- https://u107207006.github.io/id-lottery/
+ 人民做主｜Let the People Decide https://u107207006.github.io/id-lottery/
 
   - - - - - ------ - - - - 
 
