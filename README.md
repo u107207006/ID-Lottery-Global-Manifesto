@@ -3,6 +3,10 @@
 
  - - - ---- - - - 
 
+ https://u107207006.github.io/id-lottery/
+
+  - - - - - ------ - - - - 
+
 國際開源數位存證公告 / Global Open-Source Registry Notice (升級版)
 English:
 
