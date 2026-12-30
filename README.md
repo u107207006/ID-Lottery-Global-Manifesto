@@ -31,6 +31,43 @@ This open-source registry serves as the immutable digital proof and academic led
 
   - - - ------- - - - -
 
+「我們要的很簡單，不就是幸福快樂的生活嗎？
+
+過去幾十年，投給 A 黨，B 黨杯葛，獲利都是 A 黨；換投給 B 黨，A 黨杯葛，獲利都是 B 黨。不管誰贏，獲利的都是政黨，承擔苦果的永遠都是人民。
+既然政黨輪替解決不了問題，獲利都是政黨，為什麼不把權力還給沒有政黨包袱的我們自己？
+就像台灣的國民法官一樣，透過 ID 抽籤（公民參與），讓真正生活在這裡的普通人共同決定重要議題。相信你自己的常識與良知，很多時候，你比政客更知道什麼才是好的生活。」
+
+所以，為了人類更幸福的生活，不要政黨，不選政黨。
+ID Lottery 人民做主，國民法官概念。
+選人民，相信你自己，你比任何政客都強、都好、都優秀。
+
+ English Version（英文版）
+ 
+"What we want is simple: isn't it just a happy, fulfilling life?
+
+For decades, when we voted for Party A, Party B boycotted them, and Party A reaped the rewards. When we switched to Party B, Party A boycotted them, and Party B reaped the rewards. No matter who wins, the parties take the profits, and the people always bear the bitter consequences.
+If alternating between parties can't solve our problems and only enriches the parties, why not return the power to ourselves—free from partisan baggage?
+Just like Taiwan's Citizen Judge system, through an ID Lottery (civic participation), ordinary people who actually live here can decide on important issues together. Trust your own common sense and conscience. Most of the time, you know far better than any politician what makes a good life."
+
+So, for a happier life for all humanity: no more political parties, don't vote for parties.
+ID Lottery—let the people decide, inspired by the Citizen Judge concept.
+Choose the people. Believe in yourself. You are stronger, better, and far more capable than any politician.
+
+Versión en Español（西班牙文版）
+
+«Lo que queremos es muy sencillo: ¿no es simplemente una vida feliz?
+
+En las últimas décadas, cuando votamos por el Partido A, el Partido B boicoteó y ganó el Partido A; cuando cambiamos al Partido B, el Partido A boicoteó y ganó el Partido B. No importa quién gane, las ganancias son siempre para los partidos y las consecuencias amargas las paga siempre el pueblo.
+Si la alternancia de partidos no resuelve los problemas y solo beneficia a los partidos, ¿por qué no devolver el poder a nosotros mismos, libres de cargas partidistas?
+Al igual que el sistema de Jueces Ciudadanos de Taiwán, mediante una Lotería de ID (participación ciudadana), las personas comunes que realmente vivimos aquí podemos decidir juntos los temas importantes. Confía en tu sentido común y en tu conciencia. Muchas veces, tú sabes mucho mejor que cualquier político qué es una buena vida.»
+
+Por eso, para una vida más feliz para la humanidad: basta de partidos políticos, no votes por partidos.
+Lotería de ID (ID Lottery): el pueblo decide, bajo el concepto de Juez Ciudadano.
+Elige al pueblo. Cree en ti mismo. Eres más fuerte, mejor y más capaz que cualquier político.
+
+
+   - - - - ------------ - - - - -
+
 【公開存證公告】![公開存證公告](page-1223.png) |
 
 中華民國 115 年（2026）地方公職人員選舉系統性違法刑事告發、
